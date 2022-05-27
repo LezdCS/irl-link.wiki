@@ -1,1 +1,1 @@
-Welcome to the irl_link wiki!
+Welcome to the IRL Link wiki!
