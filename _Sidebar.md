@@ -1,5 +1,5 @@
 # Overview
-[Home](https://github.com/LezdCS/irl-link/wiki)
+**[Home](https://github.com/LezdCS/irl-link/wiki)**
 
 [Getting started](https://github.com/LezdCS/irl-link/wiki/Getting-Started)
 
