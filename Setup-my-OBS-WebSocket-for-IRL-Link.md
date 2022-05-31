@@ -1,6 +1,10 @@
 # How to setup your OBS WebSocket
 
-## OBS Websocket
+[OBS WebSocket](#obs-websocket)  
+[Ngrok](#ngrok)  
+[IRL Link](#irl-link)  
+
+## OBS WebSocket
 
 - Download the 4.9.1 [OBS WebSocket](https://github.com/obsproject/obs-websocket/releases) version
     
@@ -16,6 +20,7 @@
     - it is highly recommended to setup a password, otherwise, anyone would be able to controll your OBS if you follow the next steps of this tutorial.
     
 ![Untitled 2](https://user-images.githubusercontent.com/63884731/171161021-9e5562fa-f3d7-4119-8612-50d3860e6783.png)
+
 
 ## Ngrok
 
