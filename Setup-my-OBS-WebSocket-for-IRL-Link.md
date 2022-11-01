@@ -6,17 +6,16 @@
 
 ## OBS WebSocket
 
-- Download the 4.9.1 [OBS WebSocket](https://github.com/obsproject/obs-websocket/releases) version
+If you have an OBS Studio version above 28.0.0 then the websocket plugin is already included in your OBS Studio.
+
+If not, please get the latest [OBS WebSocket](https://github.com/obsproject/obs-websocket/releases) version.
     
-![Untitled](https://user-images.githubusercontent.com/63884731/171160833-7e5aadc5-a3d9-47eb-9fad-346de09e9c85.png)
-    
-- After installing it, go on OBS in the Tools menu
 - Now, you should have the “WebSockets Server Settings” submenu available
 
 ![Untitled 1](https://user-images.githubusercontent.com/63884731/171160983-52a16da2-94aa-46ef-ab47-f1f2eb361ab0.png)
 
 - It will open a pop-up window, we will focus on the Server Port and the password.
-    - Server Por: 4444 (it should be that by default)
+    - Server Por: 4455 (it should be that by default)
     - it is highly recommended to setup a password, otherwise, anyone would be able to controll your OBS if you follow the next steps of this tutorial.
     
 ![Untitled 2](https://user-images.githubusercontent.com/63884731/171161021-9e5562fa-f3d7-4119-8612-50d3860e6783.png)
@@ -32,7 +31,7 @@ To interact with your OBS **remotely** you will need to expose your OBS WebSocke
 - Enter in the console:
 
 ```bash
-ngrok http 4444
+ngrok http 4455
 ```
 
 Now something like this should appear:
@@ -41,7 +40,7 @@ Now something like this should appear:
 
 The only important thing for you is the forwarding https URL, we will use it in the next step.
 
-**WARNING**: every time you start the ngrok http 4444 command, the forwarding URL will change (because we are using the free plan), so keep it in mind !
+**WARNING**: every time you start the ngrok http 4455 command, the forwarding URL will change (because we are using the free plan), so keep it in mind !
 
 ## IRL Link
 
