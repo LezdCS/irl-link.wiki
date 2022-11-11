@@ -10,15 +10,18 @@ If you have an OBS Studio version above 28.0.0 then the websocket plugin is alre
 
 If not, please get the latest [OBS WebSocket](https://github.com/obsproject/obs-websocket/releases) version.
     
-- Now, you should have the “WebSockets Server Settings” submenu available
+- In the "Tools" menu you should have the “obs-websocket Settings” submenu available
 
-![Untitled 1](https://user-images.githubusercontent.com/63884731/171160983-52a16da2-94aa-46ef-ab47-f1f2eb361ab0.png)
+<img width="503" alt="image" src="https://user-images.githubusercontent.com/63884731/201300060-a0459283-c907-48cb-84bb-d3d644bf0106.png">
 
-- It will open a pop-up window, we will focus on the Server Port and the password.
-    - Server Por: 4455 (it should be that by default)
-    - it is highly recommended to setup a password, otherwise, anyone would be able to controll your OBS if you follow the next steps of this tutorial.
+- It will open a pop-up window:
+    1. Enable the websocket please check the box "Enable WebSocket Server".
+    2. Click on "Show Connect Info"
+    3. Here is the password you need to put into the IRL Link OBS settings.
+    (optional) 4. If your OBS Studio is on the same network as your phone with IRL Link you can use the Server IP provided. If not please continue to the [next step](#ngrok).
     
-![Untitled 2](https://user-images.githubusercontent.com/63884731/171161021-9e5562fa-f3d7-4119-8612-50d3860e6783.png)
+<img width="505" alt="image" src="https://user-images.githubusercontent.com/63884731/201300298-64c7a82e-a624-479b-958a-75caa3982d34.png">
+<img width="335" alt="image" src="https://user-images.githubusercontent.com/63884731/201300383-6c4731b0-45f2-453a-acd1-37c132f3c6fd.png">
 
 
 ## Ngrok
