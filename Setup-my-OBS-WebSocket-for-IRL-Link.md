@@ -18,7 +18,7 @@ If not, please get the latest [OBS WebSocket](https://github.com/obsproject/obs-
     1. Enable the websocket please check the box "Enable WebSocket Server".
     2. Click on "Show Connect Info"
     3. Here is the password you need to put into the IRL Link OBS settings.
-    (optional) 4. If your OBS Studio is on the same network as your phone with IRL Link you can use the Server IP provided. If not please continue to the [next step](#ngrok).
+    4. (optional) If your OBS Studio is on the same network as your phone with IRL Link you can use the Server IP provided. If not please continue to the [next step](#ngrok).
     
 <img width="505" alt="image" src="https://user-images.githubusercontent.com/63884731/201300298-64c7a82e-a624-479b-958a-75caa3982d34.png">
 <img width="335" alt="image" src="https://user-images.githubusercontent.com/63884731/201300383-6c4731b0-45f2-453a-acd1-37c132f3c6fd.png">
@@ -56,5 +56,7 @@ The only important thing for you is the forwarding https URL, we will use it in 
 - Press Save and go back to the home.
 
 You should now see the OBS tab at the top.
+
+<img width="250" alt="image" src="https://user-images.githubusercontent.com/63884731/201466002-fc7ee305-9181-45ea-b6c7-2811cdbffc89.jpg">
 
 Enjoy 😊
